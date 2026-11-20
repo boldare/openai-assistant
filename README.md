@@ -1,3 +1,14 @@
+> [!CAUTION]
+> **This library no longer works.** OpenAI shut down the Assistants API on 2026-08-26, and `@boldare/openai-assistant` was built on it. The demo, the Heroku button and the examples below stopped working with it. This repository is kept for reference only and is no longer maintained.
+>
+> **Its successor is [askdare](https://github.com/boldare/askdare)** (`@boldare/askdare`), from the same team. It is a new library, not version 2 of this one:
+>
+> - **Next.js instead of NestJS:** one route in your Next.js app serves the chat, and one `<script>` tag embeds it on any site. No database.
+> - **The Responses and Conversations APIs instead of Assistants:** instructions, tools and knowledge files live in your code, not in an assistant object at OpenAI.
+> - **Secure defaults:** short-lived session tokens, rate limits, daily token budgets and an origin allowlist.
+>
+> Moving an assistant over usually takes an afternoon: see **[Migrating from @boldare/openai-assistant](https://github.com/boldare/askdare/blob/main/docs/migrating-from-openai-assistant.md)**.
+
 <div align="center" style="text-align: center;">
   <a href="https://www.boldare.com/services/ai-software-development-consulting/" target="blank">
     <img src="https://assistant.ai.boldare.dev/assets/ai-assistant.jpg" width="280" alt="Boldare" />

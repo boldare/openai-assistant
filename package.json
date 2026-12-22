@@ -47,7 +47,7 @@
     "@nestjs/serve-static": "^4.0.0",
     "@nestjs/swagger": "^7.4.2",
     "@nestjs/websockets": "^10.3.0",
-    "axios": "1.7.7",
+    "axios": "1.23.0",
     "class-validator": "^0.14.1",
     "envfile": "^7.1.0",
     "ngx-markdown": "^18.1.0",
